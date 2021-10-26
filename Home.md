@@ -1,5 +1,7 @@
 Welcome to the GimpLambdaLib wiki!
 
+[[images/iconGimpLambdaLib.webp]]
+
 Introducing the free Gimp lambda library code-named GimpλLib 1.0 powered by AlSchemist. This library offers more than five thousand lines of Script-Fu code for Gimp, an open source image editing and retouching tool. Moreover, the Greek letter λ of the λLib symbolizes the Lisp lambda-calculus in its interpreted and untyped dialect TinyScheme.
 
 In addition, AlSchemist develops, tests and optimizes the λLib for the Gimp 2.10.28 Script-Fu console on Microsoft Windows 10:
