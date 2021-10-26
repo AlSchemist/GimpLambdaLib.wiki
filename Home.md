@@ -11,4 +11,4 @@ In addition, AlSchemist develops, tests and optimizes the λLib for the Gimp 2.1
 
 # 1. Download the Gimp lambda library
 
-Thus, AlSchemist delivers the free open source GimpλLib library in zipped .scm (Scheme TinyScheme Script-Fu) source code:
+Thus, AlSchemist delivers the free open source GimpλLib library in [zipped `.scm`](https://github.com/AlSchemist/GimpLambdaLib/releases/tag/v1.0.0) (Scheme TinyScheme Script-Fu) source code:
