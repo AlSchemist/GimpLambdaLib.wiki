@@ -6,8 +6,8 @@ Introducing the free Gimp lambda library code-named GimpλLib 1.0 powered by AlS
 
 In addition, AlSchemist develops, tests and optimizes the λLib for the Gimp 2.10.28 Script-Fu console on Microsoft Windows 10:
 
-* On Linux, do not use writeCrLf in 0ts-stdio.scm but use the Unix-based primitive file-glob to search files according to a joker *;
-* On Windows, use writeCrLf and prefer file-global in 0ts-stdio.scm
+* On Linux, do not use `writeCrLf` in 0ts-stdio.scm but use the Unix-based primitive `file-glob` to search files according to a joker *;
+* On Windows, use `writeCrLf` and prefer `file-global` in 0ts-stdio.scm
 
 # 1. Download the Gimp lambda library
 
